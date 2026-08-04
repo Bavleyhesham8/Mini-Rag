@@ -1,1 +1,5 @@
 # Mini-Rag
+# run fast api
+uvicorn main:app --reload --host 0.0.0.0 --port 5000 
+
+
