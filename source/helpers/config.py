@@ -10,6 +10,7 @@ class settings(BaseSettings):
     API_KEY: str
     file_allowed_extention:list
     file_max_size:int
+    file_chunksize:int
     model_config = {
         "env_file": str(ENV_FILE)
     }
