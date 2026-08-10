@@ -32,7 +32,8 @@ class DataController(BaseController):
                 projectpath,
                 randomfilename+"_"+cleanfile
             )
-        return newfilepath
+        return newfilepath,randomfilename+"_"+cleanfile
+
 
 
 
