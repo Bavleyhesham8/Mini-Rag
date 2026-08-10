@@ -24,7 +24,7 @@ async def upload_data(project_id: str, file: UploadFile, appset: settings = Depe
         )
 
     projectdir=projectcontroller().get_projectpath(projectid=project_id)
-    file_path=DataController().gen_filename(
+    file_path,file_id=DataController().gen_filename(
         orgfilename=file.filename,
         projectid=project_id
     )
@@ -46,5 +46,6 @@ async def upload_data(project_id: str, file: UploadFile, appset: settings = Depe
     
     return {
         "check":is_valid,
-        "massage":responsesignal.rightfile.value
+        "massage":responsesignal.rightfile.value,
+        "file id":file_id
     }
